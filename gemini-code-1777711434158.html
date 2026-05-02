@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vortex 3D | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #020617; /* كحلي غامق جداً */
+            color: white;
+            font-family: 'Cairo', sans-serif;
+        }
+        .tech-font { font-family: 'Orbitron', sans-serif; }
+        .neon-border {
+            border: 1px solid #22c55e; /* أخضر نيوني */
+            box-shadow: 0 0 10px #22c55e;
+        }
+        .neon-text { color: #22c55e; text-shadow: 0 0 5px #22c55e; }
+        .gradient-bg {
+            background: linear-gradient(135deg, #020617 0%, #1e1b4b 50%, #4c1d95 100%);
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+            border-color: #a855f7; /* بنفسجي */
+            box-shadow: 0 0 20px #a855f7;
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen">
+
+    <nav class="p-6 flex justify-between items-center border-b border-white/10">
+        <h1 class="tech-font text-2xl font-bold neon-text">VORTEX 3D</h1>
+        <div class="space-x-reverse space-x-6">
+            <a href="#" class="hover:text-green-400 transition">الرئيسية</a>
+            <a href="#" class="hover:text-green-400 transition">أعمالي</a>
+            <a href="#" class="px-4 py-2 neon-border rounded-lg hover:bg-green-500 hover:text-black transition">تواصل معي</a>
+        </div>
+    </nav>
+
+    <header class="py-20 px-6 text-center">
+        <h2 class="tech-font text-5xl md:text-7xl mb-4 font-extrabold tracking-tighter">
+            إبداع <span class="text-purple-500">ثلاثي الأبعاد</span> بدقة تقنية
+        </h2>
+        <p class="text-gray-400 text-xl max-w-2xl mx-auto">
+            متخصصة في تحويل الأفكار والمنتجات إلى واقع مرئي مذهل باستخدام Blender.
+        </p>
+    </header>
+
+    <section class="p-6 max-w-6xl mx-auto">
+        <h3 class="tech-font text-3xl mb-10 border-r-4 border-green-500 pr-4">معرض الأعمال</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="card bg-black/40 border border-white/10 rounded-xl overflow-hidden cursor-pointer">
+                <div class="h-48 bg-gray-800 flex items-center justify-center">
+                    <span class="text-gray-500 italic">[صورة المنتج 3D]</span>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-bold text-purple-400">تصميم منتجات</h4>
+                    <p class="text-sm text-gray-400">رندرة واقعية لبراند عطور عالمي.</p>
+                </div>
+            </div>
+            </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-500 text-sm border-t border-white/10 mt-20">
+        <p>© 2024 VORTEX 3D - جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
